@@ -1,0 +1,24 @@
+{
+  "name": "vaction-plus",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "ts-node src/worker.ts",
+    "start.watch": "nodemon src/worker.ts",
+    "workflows": "ts-node src/client.ts"
+  },
+  "keywords": [],
+  "author": "Eduardo Barbosa Silva",
+  "dependencies": {
+    "@temporalio/activity": "^1.17.2",
+    "@temporalio/client": "^1.17.2",
+    "@temporalio/worker": "^1.17.2",
+    "@temporalio/workflow": "^1.17.2"
+  },
+  "devDependencies": {
+    "@tsconfig/node20": "^20.1.9",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2"
+  }
+}
